@@ -12,23 +12,23 @@ export default function About() {
                 <div className="containerGap" />
                 <div className={`container ${poppins.className}`}>
                     <div className="leftC">
-                        <div className="text">Hi, I&apos;m a developer</div>
+                        <div className="text">Hi, I&apos;m Lianzhou</div>
                         <br />
                         <div className="textMain">
-                            I design websites. That&apos;s the long and short of it.
-                            UI and UX, Sketch, Design, and pretty decent HTML
-                            and CSS — with Javascript and that nice dabble with
-                            Java.
+                            I&apos;m an AI Algorithm Engineer specializing in Code Agent training.
+                            Currently at Alibaba Tongyi Lab, previously at ByteDance working on 
+                            Multimodal LLM post-training. My research focuses on unsupervised learning 
+                            and multimodal large language models.
                         </div>
                     </div>
                     <div className="rightC">
                         <div className="text">TL;DR</div>
                         <br />
                         <div className="textMain">
-                            Web UI &amp; UX <br />
-                            Figma
+                            Code Agent Training <br />
+                            Multimodal LLMs
                             <br />
-                            HTML &amp; CSS
+                            Unsupervised Learning
                         </div>
                         <div className="btnC">
                             <a

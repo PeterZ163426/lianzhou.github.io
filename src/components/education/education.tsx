@@ -3,19 +3,14 @@ import "./education.css";
 
 const educationList = [
   {
-    school: "School",
-    year: "20xx-20xx",
-    description: "General Studies",
+    school: "University of Electronic Science and Technology of China (UESTC)",
+    year: "2019-2023",
+    description: "Bachelor's Degree",
   },
   {
-    school: "University",
-    year: "20xx-20xx",
-    description: "Diploma in Computer Science",
-  },
-  {
-    school: "More",
-    year: "20xx-20xx",
-    description: "Something here too.",
+    school: "University of Science and Technology of China (USTC)",
+    year: "2023-2026",
+    description: "Master's Degree - Unsupervised Learning & Multimodal LLM",
   },
 ];
 

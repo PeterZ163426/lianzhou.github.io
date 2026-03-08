@@ -12,9 +12,9 @@ export default function Hero() {
     useEffect(() => {
         const typed = new Typed(el.current, {
             strings: [
-                'the Unknown Developer',
-                'a UI/UX Designer',
-                'a Youtuber',
+                'an AI Algorithm Engineer',
+                'a Code Agent Researcher',
+                'a Multimodal LLM Expert',
             ],
             typeSpeed: 150,
             backSpeed: 60,
@@ -32,7 +32,7 @@ export default function Hero() {
             <div id="hero" className="hero">
                 <div className="container">
                     <div className="icons-container" />
-                    Hi, my name is <span>Your Name</span> <br />
+                    Hi, my name is <span>Lianzhou (涟舟)</span> <br />
                     I&apos;m{' '}
                     <span id="role" ref={el}>
                         {' '}

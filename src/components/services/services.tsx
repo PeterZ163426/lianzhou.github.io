@@ -1,47 +1,35 @@
-import { BarChart3Icon, LaptopMinimal, PaintBucket } from "lucide-react";
+import { BookOpen, Brain, Code } from "lucide-react";
 import "./services.css";
 
 export default function Services() {
   return (
-    // TODO: Add services  icons
-    <div className="servicesC" id="services" style={{ marginBottom: "60px" }}>
-      <div className="title">     SERVICES 🛠️</div>
+    <div className="servicesC" id="publications" style={{ marginBottom: "60px" }}>
+      <div className="title">     PUBLICATIONS 📄</div>
       <div className="titleGap" />
       <div className="titleGap" />
-      <div className="titleSmall">What I Offer</div>
+      <div className="titleSmall">Research Papers</div>
       <div className="containerGap" />
       <div className="titleGap" />
       <div className="container">
         <div className="serviceItem">
           <div className="serviceIcon">
-            <LaptopMinimal size={40} />
+            <Brain size={40} />
           </div>
           <div className="serviceText">
-            <div className="text">Web Dev</div>
+            <div className="text">Domain Contrast Network for ALS Identification</div>
             <div className="textMain">
-              Building responsive and high-quality websites.
+              Cross-muscle ALS disease identification with EMG signal using domain contrast networks.
             </div>
           </div>
         </div>
         <div className="serviceItem">
           <div className="serviceIcon">
-            <PaintBucket size={40} />{" "}
+            <BookOpen size={40} />{" "}
           </div>
           <div className="serviceText">
-            <div className="text">UI/UX Design</div>
+            <div className="text">UMIMO: Universal Unsupervised Learning</div>
             <div className="textMain">
-              Designing user-friendly interfaces and experiences.
-            </div>
-          </div>
-        </div>
-        <div className="serviceItem">
-          <div className="serviceIcon">
-            <BarChart3Icon size={40} />{" "}
-          </div>
-          <div className="serviceText">
-            <div className="text">SEO Expert</div>
-            <div className="textMain">
-              Optimizing websites for better search engine ranking.
+              Mmwave Radar Sensing with MIMO Array Synthesis using universal unsupervised learning.
             </div>
           </div>
         </div>
